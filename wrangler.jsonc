@@ -1,0 +1,9 @@
+{
+  // Cloudflare hosting settings for Laura's fractional Customer Marketing site.
+  // "name" must match the Worker name in the Cloudflare dashboard.
+  "name": "laura-fractional-site",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "."
+  }
+}
