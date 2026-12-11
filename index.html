@@ -145,11 +145,15 @@
         "Customer Community programs",
         "Webinars",
         "Customer success",
-        "Hospitality and customer experience"
+        "Hospitality and customer experience",
+        "AI workflows for marketing",
+        "Marketing automation",
+        "Virtual events and webinars"
       ],
       "sameAs": [
         "https://www.linkedin.com/in/lauraporcincula/"
-      ]
+      ],
+      "description": "Senior Customer Marketer with over 10 years in SaaS. Ran more than 40 virtual events at Sprout Social, earned the Marketing Innovator Award for a workshop series that lifted product adoption 6%, and drove an 11% increase in integration connections from a single event."
     },
     {
       "@type": "FAQPage",
@@ -281,6 +285,9 @@
       .hero h1 { font-size: clamp(2.7rem, 5.8vw, 4.6rem); line-height: 1.05; letter-spacing: -0.03em; }
       .hero .lede { margin-top: 1.5rem; }
       .hero .where { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; align-items: center; font-family: var(--serif); font-weight: 600; font-size: 1.15rem; color: var(--ink); }
+      .hero .based { display: flex; align-items: center; gap: .4rem; margin: 1.1rem 0 0; font-size: .95rem; font-weight: 600; color: var(--violet-deep); }
+      .hero .based svg { width: 17px; height: 17px; color: var(--violet-deep); }
+      .hero .cta { display: table; }
       .hero .where li + li::before { content: "\2022"; display: inline-block; margin: 0 .65rem; font-size: 1.5rem; line-height: 0; vertical-align: -.12em; }
       .portrait { position: relative; width: min(400px, 88%); aspect-ratio: 1; margin: 0 auto; }
       .portrait .disc { position: absolute; inset: 0; border-radius: 50%; overflow: hidden;
@@ -298,10 +305,11 @@
       <div class="wrap hero-grid">
         <div>
           <h1 id="hero-title">Your customers are your best growth channel. <span class="grad">Let's treat them that way.</span></h1>
-          <p class="lede">I'm a senior Customer Marketing lead who plugs into your team part time to launch the adoption, retention, Community and advocacy programs you know you need but don't have the bandwidth to build.</p>
+          <p class="lede">I'm a senior Customer Marketer with over 10 years in SaaS. I join your team to build and run the adoption, retention, community and advocacy programs you know you need but don't have the bandwidth to build.</p>
           <ul class="where" aria-label="How I work">
-            <li>Fractional</li><li>Contract</li><li>Full-time</li><li>Based in Kirkland, WA</li>
+            <li>Fractional</li><li>Contract</li><li>Full-time</li>
           </ul>
+          <p class="based"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg>Based in Kirkland, WA</p>
           <a class="cta" href="mailto:lauraporcincula@gmail.com?subject=Let%27s%20schedule%20a%20call&amp;body=Hi%20Laura%2C%0A%0AI%27d%20like%20to%20schedule%20a%20call.%0A%0AName%3A%0AEmail%3A%0A%0AWhat%20we%27re%20working%20on%3A%0A%0AOur%20team%27s%20goals%3A%0A%0AHow%20long%20we%27d%20need%20help%3A%0A%0AA%20few%20times%20that%20work%20for%20me%3A%0A%0A">Schedule a call<span class="sr"> (opens your email app)</span></a>
         </div>
         <figure class="me">
@@ -313,6 +321,27 @@
       </div>
     </section>
 
+    <style>
+      .proof { padding: 0 0 4.5rem; }
+      .stats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; }
+      .stats li { background: #fff; border-radius: 14px; padding: 1.4rem 1.5rem; box-shadow: 0 2px 6px rgba(19, 17, 41, .06), 0 14px 34px rgba(106, 79, 216, .12); }
+      .stats .num { display: block; font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--ink); }
+      .stats .num::after { content: ""; display: block; width: 36px; height: 4px; border-radius: 2px; background: var(--c); margin-top: .7rem; }
+      .stats p { margin: .7rem 0 0; font-size: .95rem; }
+      @media (max-width: 900px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (max-width: 480px) { .stats { grid-template-columns: 1fr; } }
+    </style>
+    <section class="proof" aria-labelledby="proof-title">
+      <div class="wrap">
+        <h2 id="proof-title" class="sr">Results at a glance</h2>
+        <ul class="stats">
+          <li class="c1"><span class="num">10+</span><p>Years in SaaS, from onboarding and customer success to Customer Marketing</p></li>
+          <li class="c2"><span class="num">40+</span><p>Virtual events and product workshops planned, promoted and run</p></li>
+          <li class="c3"><span class="num">6%</span><p>Lift in product adoption from an award-winning workshop series</p></li>
+          <li class="c4"><span class="num">11%</span><p>More integration connections from a single targeted event</p></li>
+        </ul>
+      </div>
+    </section>
     <style>
       .blurbs { display: flex; flex-wrap: wrap; gap: 1.2rem 1.4rem; margin-top: 3rem; align-items: flex-start; }
       .blurb { background: #fff; border: 0; border-radius: 14px; padding: 1.1rem 1.5rem; color: var(--ink); font-size: 1.02rem; box-shadow: 0 2px 6px rgba(19, 17, 41, .06), 0 14px 34px rgba(106, 79, 216, .14); }
@@ -345,15 +374,15 @@
       <div class="wrap">
         <p class="label">What I take off your plate</p>
         <h2 id="services-title">Strategy and execution, <span class="grad">not just a deck.</span></h2>
-        <p class="lede">A few days a week or by project. You get a senior Customer Marketer who ships, not just a set of recommendations. I'm open to fractional, contract and full-time work.</p>
+        <p class="lede">You get a senior Customer Marketer who writes, designs, launches and measures the work, not just a deck of recommendations. I'm open to fractional, contract and full-time work.</p>
         <ul class="ways" aria-label="Ways I work">
           <li class="c1">Fractional</li><li class="c2">Contract</li><li class="c3">Full-time</li>
         </ul>
         <div class="cards">
-          <article class="card c1"><h3>Lifecycle &amp; Adoption Campaigns</h3><p>Onboarding, feature adoption and re-engagement programs that get customers to value faster and keep them using what they bought.</p></article>
-          <article class="card c2"><h3>Retention &amp; Expansion Programs</h3><p>Renewal and upsell campaigns built hand in hand with customer success, so the right accounts learn about the right next step at the right time.</p></article>
-          <article class="card c3"><h3>Customer Advocacy &amp; Storytelling</h3><p>Case studies, testimonials, reviews and customer stories that turn your happiest customers into your most convincing sales asset.</p></article>
-          <article class="card c4"><h3>Community &amp; Webinars</h3><p>Customer communities, webinar series and events that build loyalty, surface feedback and give customers a reason to stick around.</p></article>
+          <article class="card c1"><h3>Lifecycle &amp; Adoption Campaigns</h3><p>Behavior based email nurtures, trigger based workflows and live and on demand education that get customers to value faster and keep them using what they bought.</p></article>
+          <article class="card c2"><h3>Retention &amp; Expansion Programs</h3><p>Renewal and upsell campaigns built hand in hand with customer success, so the right accounts learn about the right next step at the right time, and at-risk accounts get support before renewal.</p></article>
+          <article class="card c3"><h3>Customer Advocacy &amp; Storytelling</h3><p>I find customers with a great story, make it easy for them to share it, and turn their wins into case studies, short videos, reviews and webinar presentations your sales team can use.</p></article>
+          <article class="card c4"><h3>Community &amp; Webinars</h3><p>Customer communities, webinar series and events that build loyalty, surface feedback and give customers a reason to stick around, including automated webinars that run every week.</p></article>
         </div>
       </div>
     </section>
@@ -369,9 +398,9 @@
         <h2 id="process-title">Low lift for your team, <span class="grad">fast time to impact.</span></h2>
         <ol class="steps">
           <li class="c1"><h3>Intro Call</h3><p>We talk through your customers, your goals and where things are getting stuck.</p></li>
-          <li class="c2"><h3>Quick-Win Plan</h3><p>I map out the first programs to launch, who owns what and how we'll measure success.</p></li>
-          <li class="c3"><h3>Build &amp; Launch</h3><p>I plan, write and launch the work inside your existing tools, alongside your team.</p></li>
-          <li class="c4"><h3>Measure &amp; Scale</h3><p>We review the results together, double down on what's working and cut what isn't.</p></li>
+          <li class="c2"><h3>Quick-Win Plan</h3><p>Together we choose the first programs to launch, starting with what you brought me in for, and agree on who owns what and how we'll measure success.</p></li>
+          <li class="c3"><h3>Build &amp; Launch</h3><p>Working from the plan we agree on, I write and launch the work inside your existing tools, side by side with your team.</p></li>
+          <li class="c4"><h3>Measure &amp; Scale</h3><p>We review the results together, double down on what's working, cut what isn't and automate what repeats.</p></li>
         </ol>
       </div>
     </section>
@@ -449,9 +478,10 @@
         <div class="about-grid">
           <div>
             <p>I've spent my whole career on the customer side of the business, and it shapes how I market.</p>
-            <p>For five years I led Customer Marketing programs at Sprout Social, focused on product adoption, retention, account growth and advocacy through lifecycle campaigns, Community, webinars and customer stories.</p>
+            <p>For five years I led Customer Marketing programs at Sprout Social, focused on product adoption, retention, account growth and advocacy. I ran more than 40 virtual events, turned one-off workshops into automated onboarding webinars for five products, and built many programs from scratch, writing the copy, designing the assets and measuring the results myself.</p>
             <p>Before marketing, I worked directly with customers in sales, customer success, support and implementation at Sprout Social and Booking.com. I know what makes customers stay because I've been on the other end of their calls, tickets and renewal conversations.</p>
             <p>And before tech, I spent more than a decade in hospitality, from golf and resort operations to front office, housekeeping and reservations management. Hospitality taught me that great customer experiences are designed on purpose. I bring that same mindset to every program I build.</p>
+            <p>Today, I build AI skills and automated workflows in Claude that take the busywork out of campaigns, with review checkpoints built in, so a lean team can run programs that used to take a whole department.</p>
             <a class="cta" href="mailto:lauraporcincula@gmail.com?subject=Let%27s%20schedule%20a%20call&amp;body=Hi%20Laura%2C%0A%0AI%27d%20like%20to%20schedule%20a%20call.%0A%0AName%3A%0AEmail%3A%0A%0AWhat%20we%27re%20working%20on%3A%0A%0AOur%20team%27s%20goals%3A%0A%0AHow%20long%20we%27d%20need%20help%3A%0A%0AA%20few%20times%20that%20work%20for%20me%3A%0A%0A">Work with me<span class="sr"> (opens your email app)</span></a>
           </div>
           <div class="award c2">
